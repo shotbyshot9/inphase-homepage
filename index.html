@@ -65,8 +65,18 @@
     }
 
     html[lang="ko"] body {
+      font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Plus Jakarta Sans', sans-serif;
       word-break: keep-all;
       overflow-wrap: break-word;
+      letter-spacing: -0.015em;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    h1, h2, h3 {
+      text-wrap: balance;
     }
 
     a {
@@ -273,7 +283,8 @@
     }
 
     html[lang="ko"] .hero h1 {
-      line-height: 1.2;
+      font-size: clamp(2.15rem, 7.2vw, 4.1rem);
+      line-height: 1.24;
       letter-spacing: -0.03em;
     }
 
@@ -519,8 +530,17 @@
     }
 
     .research-bar-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 10px;
       font-size: 0.88rem;
       color: var(--ink-secondary);
+    }
+
+    .research-bar-right .sep {
+      color: var(--ink-muted);
+      opacity: 0.6;
     }
 
     /* ── Applications (Dual-Track) ── */
@@ -555,9 +575,10 @@
 
     .track-meta {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 8px 12px;
       margin-bottom: 22px;
     }
 
@@ -891,7 +912,27 @@
       }
 
       .research-bar {
-        padding: 18px 20px;
+        padding: 20px;
+        gap: 12px;
+      }
+
+      .research-bar-left {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      .research-bar-right {
+        font-size: 0.84rem;
+      }
+
+      .hero-sub,
+      .section-desc,
+      .track-card p,
+      .tech-card p,
+      .contact-box p {
+        font-size: 0.96rem;
+        line-height: 1.72;
       }
 
       .contact-section {
@@ -1066,8 +1107,12 @@
             <span class="research-badge" data-i18n="tech.badge">Peer-Reviewed & IP-Backed</span>
             <span data-i18n="tech.barTitle">Built on foundational LLPS chemistry and proprietary formulation design</span>
           </div>
-          <div class="research-bar-right" data-i18n="tech.barRight">
-            Small (2025) · Biomacromolecules (2024, 2025) · ChemBioChem (2026)
+          <div class="research-bar-right">
+            <span class="nowrap">Small (2025)</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="nowrap">Biomacromolecules (2024, 2025)</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="nowrap">ChemBioChem (2026)</span>
           </div>
         </div>
       </div>
@@ -1172,7 +1217,7 @@
       <div class="container">
         <div class="contact-box reveal">
           <span class="contact-tagline">Engineering phases. Enabling products.</span>
-          <h2 data-i18n="contact.title">Let's Build the Next Formulation</h2>
+          <h2 data-i18n-html="contact.title">Let's Build the Next Formulation</h2>
           <p data-i18n="contact.desc">
             For specialty ingredient inquiries, custom PoC collaborations, or strategic partnerships, reach out directly to our team.
           </p>
@@ -1274,9 +1319,9 @@
           'nav.team': '팀 소개',
           'nav.contact': '문의하기',
           'nav.cta': '문의하기',
-          'hero.eyebrow': '액상 상분리(LLPS) 제형 플랫폼',
-          'hero.title': '제형의 새로운 <span class="accent-text">상(Phase)</span>을 열다',
-          'hero.sub': '액상 상분리(LLPS) 기술로 난용성·불안정·고분자 생리활성 성분의 용해도, 안정성 및 전달 한계를 해결합니다.',
+          'hero.eyebrow': 'LLPS 액상 상분리 플랫폼',
+          'hero.title': '제형의 새로운<br><span class="accent-text nowrap">상(Phase)</span>을 열다',
+          'hero.sub': '액상 상분리 기술로 난용성·불안정·고분자 생리활성 성분의 용해도, 안정성 및 전달 한계를 해결합니다.',
           'hero.ctaPrimary': '파트너십 문의',
           'hero.ctaSecondary': '플랫폼 살펴보기',
           'hero.trustLabel': '연구 기반',
@@ -1292,18 +1337,17 @@
           'tech.c3Desc': '가역적 계면 코팅 기술로 균일한 분산성과 합일 억제, 내염성 및 화장품 공용매 안정성을 확보합니다.',
           'tech.badge': '논문 · 특허 기반 원천 기술',
           'tech.barTitle': '국제 학술지 논문과 독자 특허로 검증된 LLPS 제형 설계 역량',
-          'tech.barRight': 'Small (2025) · Biomacromolecules (2024, 2025) · ChemBioChem (2026)',
           'apps.kicker': 'Applications',
           'apps.title': '하나의 플랫폼, 두 개의 성장 축',
           'apps.desc': '단일 LLPS 미세환경 제어 플랫폼을 기반으로 기능성 화장품 원료 사업과 차세대 메디컬 에스테틱 파이프라인을 확장합니다.',
           'apps.t1Pill': 'Track A',
           'apps.t1Tag': 'B2B 원료 공급 · 맞춤형 PoC',
           'apps.t1Title': '기능성 화장품 원료',
-          'apps.t1Desc': '제형화가 까다로운 고기능성 활성 성분을 고함량·고안정 수계 원료로 구현합니다. 독자 원료 공급부터 글로벌 브랜드·ODM과의 맞춤형 공동개발(PoC)까지 제공합니다.',
+          'apps.t1Desc': '제형화가 까다로운 고기능성 활성 성분을 고함량·고안정 수계 원료로 구현합니다. 독자 원료 공급부터 글로벌 브랜드·ODM과의 맞춤형 PoC 공동개발까지 제공합니다.',
           'apps.t2Pill': 'Track B',
-          'apps.t2Tag': 'R&D · 전략적 공동개발(JDA)',
+          'apps.t2Tag': 'R&D · 전략적 JDA',
           'apps.t2Title': '차세대 에스테틱 바이오소재',
-          'apps.t2Desc': '미세바늘 주사성(Injectability)과 국소 유지력(Retention)의 상충 한계를 겨냥하는 차세대 LLPS 기반 PN 스킨부스터 플랫폼을 연구개발하고 전략적 파트너십을 추진합니다.',
+          'apps.t2Desc': '미세바늘 주사성과 국소 유지력의 상충 한계를 동시에 겨냥하는 차세대 LLPS 기반 PN 스킨부스터 플랫폼을 연구개발하고 전략적 파트너십을 추진합니다.',
           'apps.c1': 'LLPS–PN 플랫폼',
           'apps.c2': '주사성 · 유지력 동시 제어',
           'apps.c3': '전략적 JDA',
@@ -1322,7 +1366,7 @@
           'team.m3Name': '최원묵',
           'team.m3c1': '서울아산병원 조교수',
           'team.m3c2': '서울대학교 의학과 의학사 · KAIST 박사',
-          'contact.title': '새로운 제형의 가능성을 함께 열어갑니다',
+          'contact.title': '새로운 제형의 가능성을<br>함께 열어갑니다',
           'contact.desc': '기능성 원료 공급, 맞춤형 제형 PoC 협업 및 전략적 파트너십 문의를 언제든 환영합니다.',
           'contact.copy': '이메일 복사',
           'contact.copied': '복사되었습니다'
