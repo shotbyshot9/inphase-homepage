@@ -1,0 +1,13 @@
+# Confidential decks & documents
+*.pptx
+*.ppt
+*.pdf
+*.key
+*.docx
+*.xlsx
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
