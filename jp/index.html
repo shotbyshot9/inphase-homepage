@@ -69,6 +69,19 @@
       white-space: nowrap;
     }
 
+    .ib {
+      display: inline-block;
+    }
+
+    h1, h2, h3 {
+      text-wrap: balance;
+      word-break: auto-phrase;
+    }
+
+    p, li, .kpi-sub, .poc-step-sub, .fact-value, .fact-sub {
+      word-break: auto-phrase;
+    }
+
     a {
       color: inherit;
       text-decoration: none;
@@ -256,9 +269,9 @@
     }
 
     .hero h1 {
-      font-size: clamp(1.85rem, 4.2vw, 3.25rem);
+      font-size: clamp(1.52rem, 4.2vw, 3.2rem);
       font-weight: 700;
-      line-height: 1.32;
+      line-height: 1.38;
       letter-spacing: -0.025em;
       max-width: 820px;
       margin-bottom: 20px;
@@ -1037,7 +1050,12 @@
       }
 
       .brand img {
-        height: 23px;
+        height: 22px;
+      }
+
+      .btn-header {
+        padding: 6px 11px;
+        font-size: 0.74rem;
       }
 
       .doc-pill {
@@ -1045,7 +1063,25 @@
       }
 
       .hero {
-        padding: 96px 0 56px;
+        padding: 92px 0 52px;
+      }
+
+      .eyebrow {
+        font-size: 0.66rem;
+        letter-spacing: 0.06em;
+        padding: 5px 12px;
+        margin-bottom: 18px;
+      }
+
+      .hero h1 {
+        font-size: clamp(1.48rem, 5.8vw, 1.95rem);
+        line-height: 1.42;
+      }
+
+      .hero-lead {
+        font-size: 0.92rem;
+        line-height: 1.82;
+        margin-bottom: 28px;
       }
 
       .company-facts {
@@ -1055,20 +1091,65 @@
 
       .kpi-grid {
         grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
+        gap: 10px;
       }
 
       .kpi-card {
-        padding: 20px 16px;
+        padding: 18px 14px;
       }
 
       .kpi-value {
+        font-size: 1.15rem;
+        white-space: nowrap;
+      }
+
+      .kpi-title {
+        font-size: 0.85rem;
+      }
+
+      .kpi-sub {
+        font-size: 0.77rem;
+        line-height: 1.58;
+      }
+
+      .evidence-bar {
+        padding: 18px 16px;
+        gap: 16px;
+      }
+
+      .evidence-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        font-size: 0.84rem;
+      }
+
+      .evidence-row .sep {
+        display: none;
+      }
+
+      .section-title {
         font-size: 1.38rem;
+        line-height: 1.38;
+      }
+
+      .track-card h3 {
+        font-size: 1.18rem;
+      }
+
+      .track-list li,
+      .barrier-card p,
+      .collab-card p,
+      .solution-box p,
+      .diff-box p,
+      .contact-card p {
+        font-size: 0.88rem;
+        line-height: 1.78;
       }
 
       section.light,
       section.subtle {
-        padding: 60px 0;
+        padding: 56px 0;
       }
 
       .track-card,
@@ -1147,12 +1228,12 @@
       <div class="container hero-inner">
         <div class="eyebrow">
           <span class="eyebrow-dot" aria-hidden="true"></span>
-          <span>STARTUP OI OSAKA · #BEAUTY &amp; WELLNESS TECH · EXECUTIVE 1-PAGER</span>
+          <span>STARTUP OI OSAKA · #BEAUTY &amp; WELLNESS TECH</span>
         </div>
 
         <h1>
-          液-液相分離（LLPS）制御による<br />
-          <span class="accent-text">次世代機能性製剤プラットフォーム</span>
+          <span class="ib">液-液相分離（LLPS）</span><span class="ib">制御による</span><br />
+          <span class="accent-text"><span class="ib">次世代機能性製剤</span><span class="ib">プラットフォーム</span></span>
         </h1>
 
         <p class="hero-lead">
@@ -1244,7 +1325,7 @@
             <span class="section-num">02</span>
             <span>Validation, Key Metrics &amp; IP</span>
           </div>
-          <h2 class="section-title">技術実証・主要指標・トラクション</h2>
+          <h2 class="section-title"><span class="ib">技術実証・主要指標・</span><span class="ib">トラクション</span></h2>
         </div>
 
         <div class="kpi-grid">
@@ -1351,25 +1432,25 @@
             <span class="section-num">04</span>
             <span>Open Innovation · Why Japan</span>
           </div>
-          <h2 class="section-title">ロート製薬様との協業・PoC提案</h2>
+          <h2 class="section-title"><span class="ib">ロート製薬様との</span><span class="ib">協業・PoC提案</span></h2>
         </div>
 
         <div class="collab-grid">
           <article class="collab-card">
             <div class="collab-num">01</div>
-            <h3>高濃度ビタミンC・難溶性有効成分の次世代安定化PoC</h3>
+            <h3><span class="ib">高濃度ビタミンC・難溶性成分の</span><span class="ib">次世代安定化PoC</span></h3>
             <p>酸化・変色しやすいビタミンCや難溶性成分の高配合水系分散・長期安定化をLLPS技術で検証し、高機能スキンケア処方の差別化を支援します。</p>
           </article>
 
           <article class="collab-card">
             <div class="collab-num">02</div>
-            <h3>PDRN・ペプチド等 高分子成分の皮膚浸透・滞留強化</h3>
-            <p>韓国大手ODMと実証済みのPDRN–LLPS技術（5 wt%・Zn–TA安定化）を応用し、次世代エイジングケア・機能性美容液の共同開発を推進します。</p>
+            <h3><span class="ib">PDRN・ペプチド等 高分子成分の</span><span class="ib">皮膚浸透・滞留強化</span></h3>
+            <p>韓国大手ODMと実証済みのPDRN–LLPS技術<span class="nowrap">（5 wt%・Zn–TA安定化）</span>を応用し、次世代エイジングケア・機能性美容液の共同開発を推進します。</p>
           </article>
 
           <article class="collab-card">
             <div class="collab-num">03</div>
-            <h3>次世代再生エステ・皮膚科／OTC領域での戦略的JDA</h3>
+            <h3><span class="ib">次世代再生エステ・皮膚科／OTC領域での</span><span class="ib">戦略的JDA</span></h3>
             <p>次世代PN製剤および機能性デリバリー基盤の共同研究・日本市場展開連携を目指します。</p>
           </article>
         </div>
@@ -1451,7 +1532,7 @@
         <div class="contact-card">
           <div>
             <div class="contact-kicker">Contact · お問い合わせ</div>
-            <h2>協業・PoC・投資に関するご相談</h2>
+            <h2><span class="ib">協業・PoC・投資に関する</span><span class="ib">ご相談</span></h2>
             <p>
               高機能性原料の共同評価、カスタムLLPS処方PoC、または日本市場向け戦略パートナーシップについて、お気軽にお問い合わせください。
             </p>
