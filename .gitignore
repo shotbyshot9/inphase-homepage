@@ -1,5 +1,6 @@
 # Confidential decks & documents
 *.pptx
+!jp/InPhase_1Pager_JP_Rohto_OI_261206.pptx
 *.ppt
 *.pdf
 *.key
